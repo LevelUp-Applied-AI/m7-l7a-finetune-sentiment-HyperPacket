@@ -1,0 +1,13 @@
+text,label,predicted_label,predicted_probability,prob_negative,prob_neutral,prob_positive
+kills the tree even though i'm only in the app.,negative,negative,0.4119871258735657,0.4119871258735657,0.2572278678417206,0.3307850658893585
+cannot open it any more,negative,negative,0.40929657220840454,0.40929657220840454,0.26722225546836853,0.32348117232322693
+i think tim needs to get an ipad if he's complaining about a doc with <number> 's of pages on his phone? clean the cobwebs out of your wallet!,neutral,negative,0.42068126797676086,0.42068126797676086,0.23629401624202728,0.34302473068237305
+good apps for photo editing,positive,positive,0.40886539220809937,0.3415149748325348,0.24961967766284943,0.40886539220809937
+i will use the app but only in the <url> let's <url> hope this helps,neutral,negative,0.3949774503707886,0.3949774503707886,0.24383394420146942,0.3611886203289032
+very useful to book hotels,positive,positive,0.38507747650146484,0.34605705738067627,0.2688654363155365,0.38507747650146484
+"it would be cooler if you could mix and match the pants, shoes, shirts, jackets, etc. instead of having to choose from predetermined outfits. i want to make my own outfit!",positive,positive,0.401989609003067,0.36466628313064575,0.23334406316280365,0.401989609003067
+"love being able to edit the raw photos my galaxy s <number> edge takes. much more convenient to edit on phone then in desktop lightroom. only problem i have is raw photos don't show up in app right away, seems i have to restart the phone for them to index, force closing the app and reopening doesn't work.",positive,negative,0.4253348112106323,0.4253348112106323,0.25830286741256714,0.31636229157447815
+way too many advertisements,positive,positive,0.3692932426929474,0.3535105586051941,0.2771962583065033,0.3692932426929474
+needs graduated filter/local adjustment asap!,neutral,negative,0.40379878878593445,0.40379878878593445,0.2634769380092621,0.33272430300712585
+"there is no way to search or jump to the pages i want. so, in a <number> page document, i have to page down until i get to where i want. very poor!",neutral,negative,0.4037778377532959,0.4037778377532959,0.2628086805343628,0.3334135115146637
+it's better than the other photo editors,neutral,positive,0.3867838978767395,0.34555891156196594,0.2676571309566498,0.3867838978767395
