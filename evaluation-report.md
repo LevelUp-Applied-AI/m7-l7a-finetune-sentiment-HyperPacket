@@ -11,27 +11,27 @@ The AARSynth app reviews Sentences-50Agree dataset contains 7,472 reviews across
 
 ## Metrics on the test split
 
-Aggregate (from smoke test):
+Aggregate (from full dataset):
 
 | Metric | Value |
 |---|---|
-| Accuracy | 0.500 |
-| Macro-F1 | 0.415 |
+| Accuracy | 0.628 |
+| Macro-F1 | 0.626 |
 
 Per class (read from `metrics.json`):
 
 | Class | F1 | Precision | Recall |
 |---|---|---|---|
-| Positive | 0.800 | 0.800 | 0.800 |
-| Neutral  | 0.000 | 0.000 | 0.000 |
-| Negative | 0.444 | 0.286 | 1.000 |
+| Positive | 0.686 | 0.716 | 0.659 |
+| Neutral  | 0.486 | 0.464 | 0.510 |
+| Negative | 0.708 | 0.710 | 0.705 |
 
 ## Confusion matrix
 | True \ Predicted | negative | neutral | positive |
 |---|---|---|---|
-| **negative** | 2 | 0 | 0 |
-| **neutral** | 4 | 0 | 1 |
-| **positive** | 1 | 0 | 4 |
+| **negative** | 352 | 127 | 20 |
+| **neutral** | 108 | 236 | 119 |
+| **positive** | 36 | 146 | 351 |
 
 ## Three qualitative error examples (one per class)
 
@@ -58,4 +58,4 @@ Per class (read from `metrics.json`):
 - **Reasoning:** The sentence lacks strong sentiment signals, but the phrase "hope this helps" might have been found in the context of bug reports or complaints in the training data, nudging the model to falsely predict a negative sentiment.
 
 ## Hugging Face Hub model URL
-https://huggingface.co/<your-username>/m7-app-review-sentiment
+https://huggingface.co/ZalienPixel/m7-app-review-sentiment

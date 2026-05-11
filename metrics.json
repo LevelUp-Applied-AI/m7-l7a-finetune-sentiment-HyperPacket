@@ -1,19 +1,19 @@
 {
-  "accuracy": 0.5,
-  "macro_f1": 0.4148148148148148,
+  "accuracy": 0.6280936454849498,
+  "macro_f1": 0.6264504683529317,
   "per_class_f1": {
-    "negative": 0.4444444444444444,
-    "neutral": 0.0,
-    "positive": 0.8
+    "negative": 0.7075376884422111,
+    "neutral": 0.48559670781893005,
+    "positive": 0.6862170087976539
   },
   "per_class_precision": {
-    "negative": 0.2857142857142857,
-    "neutral": 0.0,
-    "positive": 0.8
+    "negative": 0.7096774193548387,
+    "neutral": 0.4636542239685658,
+    "positive": 0.7163265306122449
   },
   "per_class_recall": {
-    "negative": 1.0,
-    "neutral": 0.0,
-    "positive": 0.8
+    "negative": 0.7054108216432866,
+    "neutral": 0.509719222462203,
+    "positive": 0.6585365853658537
   }
 }
